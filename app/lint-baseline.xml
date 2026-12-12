@@ -37,7 +37,7 @@
     <issue
         id="NewerVersionAvailable"
         message="A newer version of org.jlleitschuh.gradle.ktlint than 14.2.0 is available: 15.0.1"
-        errorLine1="ktlint = &quot;14.2.0&quot;"
+        errorLine1="ktlint = &quot;15.0.1&quot;"
         errorLine2="         ~~~~~~~~">
         <location
             file="../gradle/libs.versions.toml"
@@ -48,7 +48,7 @@
     <issue
         id="NewerVersionAvailable"
         message="A newer version of io.nlopez.compose.rules:ktlint than 0.6.9 is available: 0.7.0"
-        errorLine1="ktlintComposeVersion = &quot;0.6.9&quot;"
+        errorLine1="ktlintComposeVersion = &quot;0.7.0&quot;"
         errorLine2="                       ~~~~~~~">
         <location
             file="../gradle/libs.versions.toml"
