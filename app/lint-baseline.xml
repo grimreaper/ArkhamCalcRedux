@@ -35,46 +35,13 @@
     </issue>
 
     <issue
-        id="GradleDependency"
-        message="A newer version of org.jetbrains.kotlin:kotlin-bom than 2.4.21 is available: 2.5.0"
-        errorLine1="kotlin = &quot;2.4.21&quot;"
-        errorLine2="         ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="17"
-            column="10"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.4.21 is available: 2.5.0"
-        errorLine1="kotlin = &quot;2.4.21&quot;"
-        errorLine2="         ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="17"
-            column="10"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of org.jetbrains.kotlin.plugin.serialization than 2.4.21 is available: 2.5.0"
-        errorLine1="kotlinSerialization = &quot;2.4.21&quot;"
-        errorLine2="                      ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="18"
-            column="23"/>
-    </issue>
-
-    <issue
         id="NewerVersionAvailable"
         message="A newer version of org.jlleitschuh.gradle.ktlint than 14.2.0 is available: 15.0.1"
         errorLine1="ktlint = &quot;14.2.0&quot;"
         errorLine2="         ~~~~~~~~">
         <location
             file="../gradle/libs.versions.toml"
-            line="21"
+            line="20"
             column="10"/>
     </issue>
 
@@ -85,7 +52,7 @@
         errorLine2="                       ~~~~~~~">
         <location
             file="../gradle/libs.versions.toml"
-            line="22"
+            line="21"
             column="24"/>
     </issue>
 
